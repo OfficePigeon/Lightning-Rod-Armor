@@ -3,8 +3,8 @@
   "package": "fun.wich.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-	"LivingEntityMixin",
-	"ServerWorldMixin"
+	"LightningRodCopperArmorLivingEntityMixin",
+	"LightningRodCopperArmorServerWorldMixin"
   ],
   "injectors": {
 	"defaultRequire": 1

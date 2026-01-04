@@ -19,8 +19,8 @@ import java.util.List;
 import java.util.Optional;
 
 @Mixin(ServerWorld.class)
-public abstract class ServerWorldMixin extends World implements EntityLookupView, StructureWorldAccess {
-	protected ServerWorldMixin(MutableWorldProperties properties, RegistryKey<World> registryRef, DynamicRegistryManager registryManager, RegistryEntry<DimensionType> dimensionEntry, boolean isClient, boolean debugWorld, long seed, int maxChainedNeighborUpdates) {
+public abstract class LightningRodCopperArmorServerWorldMixin extends World implements EntityLookupView, StructureWorldAccess {
+	protected LightningRodCopperArmorServerWorldMixin(MutableWorldProperties properties, RegistryKey<World> registryRef, DynamicRegistryManager registryManager, RegistryEntry<DimensionType> dimensionEntry, boolean isClient, boolean debugWorld, long seed, int maxChainedNeighborUpdates) {
 		super(properties, registryRef, registryManager, dimensionEntry, isClient, debugWorld, seed, maxChainedNeighborUpdates);
 	}
 	@Inject(method="getLightningRodPos", at = @At(value="HEAD"), cancellable = true)

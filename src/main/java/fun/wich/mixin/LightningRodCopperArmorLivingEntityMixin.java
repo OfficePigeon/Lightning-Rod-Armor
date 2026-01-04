@@ -17,8 +17,8 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LivingEntity.class)
-public abstract class LivingEntityMixin extends Entity implements Attackable, ServerWaypoint {
-	public LivingEntityMixin(EntityType<?> type, World world) { super(type, world); }
+public abstract class LightningRodCopperArmorLivingEntityMixin extends Entity implements Attackable, ServerWaypoint {
+	public LightningRodCopperArmorLivingEntityMixin(EntityType<?> type, World world) { super(type, world); }
 	@Inject(method="tickMovement", at=@At("HEAD"))
 	private void LightningRodArmor_SparkleDuringThunderstorms(CallbackInfo ci) {
 		World world = this.getEntityWorld();
